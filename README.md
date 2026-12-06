@@ -117,7 +117,7 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
 
 **Documentação de Software e Gestão do Conhecimento**
 
-- Documentação como código
+- Documentação como código (Doc as Code)
 - Inteligência artificial aplicada à produtividade e à documentação
 - Automação de processos e tarefas
 - Boas práticas para documentação de produtos digitais (SaaS)
