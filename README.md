@@ -29,8 +29,9 @@ Experiência em documentação de software, gestão do conhecimento e comunicaç
 
 </div>
 
-<br>
 ---
+
+<br>
 
 ## Sobre mim
 
