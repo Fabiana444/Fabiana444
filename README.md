@@ -131,17 +131,17 @@ Projetos práticos em Análise de Dados, IA e Machine Learning (avaliações no 
 
 **Documentação de Software e Gestão do Conhecimento**
 
-- Documentação como código (Doc as Code)
+- Documentação como código (Doc as Code), Ci/CD
 - Inteligência artificial aplicada à produtividade e à documentação
 - Automação de processos e tarefas
 - Boas práticas para documentação de produtos digitais (SaaS)
-- Knowledge Management
+- Knowledge Management/ Documentation Engineer
 
   <br>
 
 **Dados e Inteligência Artificial**
 
-- Análise de Dados
+- Análise de Dados ( • Python  • Jupyter  • Pandas intermediário)
 - Análise Exploratória de Dados
 - Inteligência Artificial e IA Preditiva
 - Agentes de IA e arquitetura RAG
