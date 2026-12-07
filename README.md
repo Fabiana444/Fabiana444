@@ -91,7 +91,7 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
 | **Relatórios Automatizados de Documentação** | **Automação de release notes múltiplos produtos** |
 |:---:|:---:|
 | [<img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/79d8e47a380d8096d096ca99eaea1a64c733ed4e/assets/autreports-og-1200x630-v2.png" width="100%" height="210" alt="AutReports — relatório automatizado de Documentação Técnica">](https://github.com/Fabiana444/Fabiana444/blob/79d8e47a380d8096d096ca99eaea1a64c733ed4e/assets/autreports-og-1200x630-v2.png) | [<img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/main/assets/fluxo_automacao-release-notes-sharepoint-alta%20defini%C3%A7%C3%A3o1200x630%402x.png" width="100%" height="210" alt="Automação de release notes com SharePoint">](https://github.com/Fabiana444/Fabiana444/blob/main/assets/fluxo_automacao-release-notes-sharepoint-alta%20defini%C3%A7%C3%A3o1200x630%402x.png) |
-| O <a href="https://autreports.docspace.tec.br/" target="_blank">AutReports</a> reúne as entregas de equipes de Documentação Técnica e monta relatórios com números, tabelas e gráficos calculados por automação. **Tecnologias:** Python, Pandas, NumPy, Matplotlib e Seaborn. | Automação de release notes de múltiplos produtos, integrando consulta de versões no Jira, Microsoft 365 Workspace e GitHub. |
+| O <a href="https://autreports.docspace.tec.br/" target="_blank">AutReports</a> reúne as entregas de equipes de Documentação Técnica e monta relatórios com números, tabelas e gráficos calculados por automação. <p>**Tecnologias:** Python, Pandas, NumPy, Matplotlib e Seaborn. | Automação de release notes de múltiplos produtos, integrando consulta de versões no Jira, Microsoft 365 Workspace e GitHub. |
 
 
 
