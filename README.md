@@ -88,7 +88,7 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
 
 <table width="100%">
   <tr>
-    <th>• Docs as Code &nbsp;&nbsp; • CI/CD &nbsp;&nbsp; • Números verificáveis e custo zero de tokens</th>
+    <th>AutReports: Relatórios Automatizados de Documentação</th>
   </tr>
   <tr>
     <td>
