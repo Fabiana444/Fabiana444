@@ -21,14 +21,6 @@ Experiência em documentação de software, gestão do conhecimento e comunicaç
 
 ---
 
-<br>
-Technical Writing · Software Documentation · Technical Documentation · Knowledge Management · Knowledge Base · Information Architecture · UX Writing · Documentation as Code · Markdown · Data Analysis · Exploratory Data Analysis · Data Visualization · Artificial Intelligence (AI) · Predictive Analytics · AI Agents · Retrieval-Augmented Generation (RAG) · Workflow Automation · GitHub Actions · Process Improvement · Continuous Improvement
-
-<br>
-
-
----
-
 <div align="center">
 
 &nbsp;&nbsp;&nbsp; [Sobre mim](#sobre-mim) &nbsp;&nbsp;&nbsp;· [Projetos autorais](#projetos-autorais) &nbsp;&nbsp;&nbsp;· [Competências e conhecimentos](#competências-e-conhecimentos) &nbsp;&nbsp;&nbsp;· [Formação](#formação-e-desenvolvimento-profissional) &nbsp;&nbsp;&nbsp;· [Contato](#portfólio-e-presença-profissional)
