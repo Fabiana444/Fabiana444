@@ -85,6 +85,28 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
 <br>
 <br>
 
+
+<table>
+  <tr>
+    <th>• Docs as Code</th>
+    <th>• CI/CD</th>
+    <th>• Números verificáveis e custo zero de tokens</th>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <img src="URL_DO_GIF" width="100%" alt="AutReports — relatório automatizado de Documentação Técnica">
+    </td>
+  </tr>
+</table>
+
+<p>O AutReports reúne as entregas das equipes de Documentação Técnica e monta o relatório com números, gráficos e tabelas, calculados por automação. Ele integra as automações de documentação, como GitHub, release notes e manuais, e separa o que foi gerado por automação do que foi escrito e revisado por pessoas, com o tempo de Escrita humana e de Revisão humana medido. A IA é opcional: pode ser integrada para redigir o Resumo Executivo completo, e sem ela o relatório continua completo.</p>
+
+<br>
+<br>
+
+
+<br>
+<br>
 | **Automação de release notes** | **Automação de manuais de produto** |
 |:---:|:---:|
 | [<img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/main/assets/automacao-release-notes-docspace.png" width="100%" alt="Automação de release notes">](https://github.com/Fabiana444/Fabiana444/blob/main/assets/automacao-release-notes-docspace.png) | [<img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/main/assets/automacao-manuais-docspace.png" width="100%" alt="Automação de manuais do DocSpace">](https://github.com/Fabiana444/Fabiana444/blob/main/assets/automacao-manuais-docspace.png) |
