@@ -22,7 +22,7 @@ Experiência em documentação de software, gestão do conhecimento e comunicaç
 
 ---
 <br>
-
+<br>
 <div align="center">
 
 &nbsp;&nbsp;&nbsp; [Sobre mim](#sobre-mim) &nbsp;&nbsp;&nbsp;· [Projetos autorais](#projetos-autorais) &nbsp;&nbsp;&nbsp;· [Competências e conhecimentos](#competências-e-conhecimentos) &nbsp;&nbsp;&nbsp;· [Formação](#formação-e-desenvolvimento-profissional) &nbsp;&nbsp;&nbsp;· [Contato](#portfólio-e-presença-profissional)
@@ -30,8 +30,6 @@ Experiência em documentação de software, gestão do conhecimento e comunicaç
 </div>
 
 ---
-
-<br>
 
 ## Sobre mim
 
