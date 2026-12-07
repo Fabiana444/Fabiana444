@@ -47,7 +47,7 @@ A experiência como Technical Writing e na Gestão do Conhecimento se soma ao de
 
 ## Projetos autorais
 
-Projetos práticos em Análise de Dados, IA e Machine Learning (avaliações no curso de Desenvolvimento de IA para Análise Preditiva).
+Cases de Desenvolvimento de aplicações e SaaS, Automações de documentação Técnica, Análise de Dados e Machine Learning.
 
 <br>
 
@@ -113,6 +113,8 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
 <br>
 
 ### Dados e Machine Learning
+
+Projetos práticos em Análise de Dados, IA e Machine Learning (avaliações no curso de Desenvolvimento de IA para Análise Preditiva).
 
 | **Sales Insight PY** | **Machine Learning e Inteligência Artificial** |
 |:---:|:---:|
