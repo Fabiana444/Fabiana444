@@ -99,7 +99,7 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
   </tr>
 </table>
 
-<p>O AutReports reúne as entregas de equipes de Documentação Técnica e monta um relatório com números, tabelas e gráficos, calculados por automação. Ele integra indicadores de documentações automatizadas e escritas por Tech Writers, separando o que foi gerado por automação do que foi escrito e revisado por humanos. A IA é opcional: pode ser integrada para redigir o Resumo Executivo completo. Sem ela, o relatório continua completo.</p>
+<p>O <a href="https://autreports.docspace.tec.br/" target="_blank">AutReports</a> reúne as entregas de equipes de Documentação Técnica e monta um relatório com números, tabelas e gráficos, calculados por automação. Ele integra indicadores de documentações automatizadas e escritas por Tech Writers, separando o que foi gerado por automação do que foi escrito e revisado por humanos. A IA é opcional: pode ser integrada para redigir o Resumo Executivo completo. Sem ela, o relatório continua completo.</p>
 
 <br>
 <br>
