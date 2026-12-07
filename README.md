@@ -86,12 +86,20 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
 <br>
 <br>
 
+<table width="100%">
+  <tr>
+    <th>• Docs as Code &nbsp;&nbsp; • CI/CD &nbsp;&nbsp; • Números verificáveis e custo zero de tokens</th>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Fabiana444/Fabiana444/blob/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif">
+        <img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif" width="100%" alt="AutReports — relatório automatizado de Documentação Técnica">
+      </a>
+    </td>
+  </tr>
+</table>
 
-**Docs as Code e CI/CD** 
-
-[<img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif" width="100%" alt="AutReports — relatório automatizado de Documentação Técnica">(https://github.com/Fabiana444/Fabiana444/blob/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif) 
-O <a href="https://autreports.docspace.tec.br/" target="_blank">AutReports</a> reúne as entregas de equipes de Documentação Técnica e monta um relatório com números, tabelas e gráficos, calculados por automação. Ele integra indicadores de documentações automatizadas e escritas por Tech Writers, separando o que foi gerado por automação do que foi escrito e revisado por humanos.
-
+<p>O <a href="https://autreports.docspace.tec.br/" target="_blank">AutReports</a> reúne as entregas de equipes de Documentação Técnica e monta um relatório com números, tabelas e gráficos, calculados por automação. Ele integra indicadores de documentações automatizadas e escritas por Tech Writers, separando o que foi gerado por automação do que foi escrito e revisado por humanos. A IA é opcional: pode ser integrada para redigir o Resumo Executivo completo. Sem ela, o relatório continua completo.</p>
 
 <br>
 <br>
