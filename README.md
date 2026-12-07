@@ -84,6 +84,7 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
 <p>CD (Entrega ou Implantação Contínua): automatiza etapas para preparar ou publicar essas alterações.</p>
 
 <br>
+<br>
 
 <table width="100%">
   <tr>
@@ -100,7 +101,7 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
   </tr>
 </table>
 
-<p>O AutReports reúne as entregas das equipes de Documentação Técnica e monta o relatório com números, gráficos e tabelas, calculados por automação. Ele integra as automações de documentação, como GitHub, release notes e manuais, e separa o que foi gerado por automação do que foi escrito e revisado por pessoas, com o tempo de Escrita humana e de Revisão humana medido. A IA é opcional: pode ser integrada para redigir o Resumo Executivo completo, e sem ela o relatório continua completo.</p>
+<p>O AutReports reúne as entregas de equipes de Documentação Técnica e monta um relatório com números, tabelas e gráficos, calculados por automação. Ele integra indicadores de documentações automatizadas e escritas por Tech Writers, separando o que foi gerado por automação do que foi escrito e revisado por humanos. A IA é opcional: pode ser integrada para redigir o Resumo Executivo completo. Sem ela, o relatório continua completo.</p>
 
 <br>
 <br>
