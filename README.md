@@ -74,34 +74,37 @@ Projetos próprios (AI Product Builder) e experimentações voltadas ao desenvol
 
 <br>
 
+
 ### Automações
 
 Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuous Integration/Continuous Delivery/Deployment).
 
-<p>CI (Integração Contínua): automatiza a integração e a validação de alterações feitas no código ou na documentação.
+<p>CI (Integração Contínua): automatiza a integração e a validação de alterações feitas no código ou na documentação.</p>
 
-<p>CD (Entrega ou Implantação Contínua): automatiza etapas para preparar ou publicar essas alterações.
+<p>CD (Entrega ou Implantação Contínua): automatiza etapas para preparar ou publicar essas alterações.</p>
 
 <br>
-<br>
 
-
-
-| **• Docs as Code** | **• CI/CD** | **• Números verificáveis e custo zero de tokens** |
-|:---:|:---:|:---:|
-| [<img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif" width="100%" alt="AutReports — relatório automatizado de Documentação Técnica">](https://github.com/Fabiana444/Fabiana444/blob/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif) |
+<table width="100%">
+  <tr>
+    <th>• Docs as Code</th>
+    <th>• CI/CD</th>
+    <th>• Números verificáveis e custo zero de tokens</th>
+  </tr>
+  <tr>
+    <td colspan="3">
+      <a href="https://github.com/Fabiana444/Fabiana444/blob/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif">
+        <img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif" width="100%" alt="AutReports — relatório automatizado de Documentação Técnica">
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p>O AutReports reúne as entregas das equipes de Documentação Técnica e monta o relatório com números, gráficos e tabelas, calculados por automação. Ele integra as automações de documentação, como GitHub, release notes e manuais, e separa o que foi gerado por automação do que foi escrito e revisado por pessoas, com o tempo de Escrita humana e de Revisão humana medido. A IA é opcional: pode ser integrada para redigir o Resumo Executivo completo, e sem ela o relatório continua completo.</p>
 
 <br>
 <br>
 
-<br>
-<br>
-
-
-<br>
-<br>
 | **Automação de release notes** | **Automação de manuais de produto** |
 |:---:|:---:|
 | [<img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/main/assets/automacao-release-notes-docspace.png" width="100%" alt="Automação de release notes">](https://github.com/Fabiana444/Fabiana444/blob/main/assets/automacao-release-notes-docspace.png) | [<img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/main/assets/automacao-manuais-docspace.png" width="100%" alt="Automação de manuais do DocSpace">](https://github.com/Fabiana444/Fabiana444/blob/main/assets/automacao-manuais-docspace.png) |
@@ -114,6 +117,8 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
 | **Automação de release notes de múltiplos produtos integrando consulta de versões no Jira, Microsoft 365 Workspace e GitHub** |
 |:---:|
 | [<img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/main/assets/fluxo_automacao-release-notes-sharepoint-alta%20defini%C3%A7%C3%A3o1200x630%402x.png" width="100%" alt="Automação de release notes com SharePoint">](https://github.com/Fabiana444/Fabiana444/blob/main/assets/fluxo_automacao-release-notes-sharepoint-alta%20defini%C3%A7%C3%A3o1200x630%402x.png) |
+
+<br>
 
 <br>
 
