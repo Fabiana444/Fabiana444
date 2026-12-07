@@ -18,7 +18,8 @@
 Experiência em documentação de software, gestão do conhecimento e comunicação técnica. Ampliando minha atuação com projetos práticos em análise de dados, inteligência artificial e automação.
 
 [LinkedIn](https://www.linkedin.com/in/fabiana-nonjah-techwriter/) &nbsp;&nbsp;&nbsp; [Portfólio](https://docspace.tec.br/) &nbsp;&nbsp;&nbsp; <a href="https://drive.google.com/file/d/1eiHQoMjb1-_GcsnbG8hFD0a3loO-jjmv/view?usp=sharing" target="_blank" rel="noopener noreferrer">Currículo</a> &nbsp;&nbsp;&nbsp; [Perfil DISC](https://docspace.tec.br/Public/perfil-disc)
-
+<br>
+<br>
 ---
 
 <div align="center">
