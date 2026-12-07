@@ -87,9 +87,11 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
 <br>
 
 <table width="100%">
-  <tr><th>• Docs as Code</th></tr>
-  <tr><th>• CI/CD</th></tr>
-  <tr><th>• Números verificáveis e custo zero de tokens</th></tr>
+  <tr>
+    <th>• Docs as Code &nbsp;&nbsp; • CI/CD &nbsp;&nbsp; • Números verificáveis e custo zero de tokens</th>
+  </tr>
+  <tr>
+    <td>
       <a href="https://github.com/Fabiana444/Fabiana444/blob/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif">
         <img src="https://raw.githubusercontent.com/Fabiana444/Fabiana444/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif" width="100%" alt="AutReports — relatório automatizado de Documentação Técnica">
       </a>
