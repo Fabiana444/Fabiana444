@@ -94,7 +94,7 @@ Fluxos de **Docs as Code** e de **automação de publicações CI/CD** (Continuo
   </tr>
   <tr>
     <td colspan="3" align="center">
-      <img src="[URL_DO_GIF](https://github.com/Fabiana444/Fabiana444/blob/d8d194e83c410f4251f5f271e5f41f29e63d0e34/assets/autreports_v1_ajustado.gif)" width="100%" alt="AutReports — relatório automatizado de Documentação Técnica">
+      <img src="[URL_DO_GIF]" width="100%" alt="AutReports — relatório automatizado de Documentação Técnica">
     </td>
   </tr>
 </table>
