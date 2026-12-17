@@ -179,8 +179,11 @@ Technical Writing · Software Documentation · Technical Documentation · Knowle
 
 <div align="right">
 
-  <a href="#top"><sub>Voltar ao topo</sub></a>&nbsp;&nbsp;
-  <a href="#top"><img src="https://img.shields.io/badge/%E2%86%91-6e7781?style=for-the-badge&labelColor=f3f4f4" alt="Voltar ao topo"></a>
+  <a href="#top">
+    <img src="https://img.shields.io/badge/%E2%86%91-6e7781?style=for-the-badge&labelColor=f3f4f4" alt="Voltar ao topo">
+  </a>
+  <br>
+  <sub>Voltar ao topo</sub>
 
 </div>
 
